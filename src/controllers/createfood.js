@@ -135,7 +135,7 @@ async function deletefood(req, res) {
     });
   } catch (err) {
     return res.status(500).json({
-      message: "Error deleting food item",
+      message: "Error deleting food itm",
     });
   }
 }
