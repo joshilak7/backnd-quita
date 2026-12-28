@@ -8,14 +8,14 @@ const fooditem = require("./routes/fooditem");
 
 const app = express();
 
-const corsOptions = {
-  origin: ["https://front-quista.vercel.app/", "http://localhost:5173"],
-  credentials: true,
-  methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-  allowedHeaders: ["Content-Type", "Authorization"],
-};
-
-app.use(cors(corsOptions));
+app.use(
+  cors({
+    origin: ["https://front-quista.vercel.app", "http://localhost:5173"],
+    credentials: true,
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+  }),
+);
 
 app.use(cookieParser());
 app.use(express.json());
